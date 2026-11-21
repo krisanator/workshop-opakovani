@@ -13,3 +13,29 @@ from pathlib import Path
 # Díky tomu program data najde, ať ho spouštíš odkudkoliv.
 SLOZKA = Path(__file__).parent
 SOUBOR = SLOZKA / "Titanic-Dataset.csv"
+
+
+def nacti_pasazery(SOUBOR):
+    with open(SOUBOR, encoding="utf-8") as f:
+        radky = list(csv.DictReader(f))
+    return radky
+
+
+def cislo_nebo_nic(text):
+    if len(text) == 0:
+        return None
+    elif text.isdigit():
+        return float(text)
+    else:
+        return text
+
+def uprav_pasazera(radek):
+    novy_radek = radek.copy()
+    novy_radek["Survived"] = int(novy_radek["Survived"])
+    novy_radek["Pclass"] = int(novy_radek["Pclass"])
+    novy_radek["SibSp"] = int(novy_radek["SibSp"])
+    novy_radek["Parch"] = int(novy_radek["Parch"])
+    novy_radek["Fare"] = float(novy_radek["Fare"])
+    novy_radek["Age"] = cislo_nebo_nic(novy_radek["Age"])
+    return novy_radek
+

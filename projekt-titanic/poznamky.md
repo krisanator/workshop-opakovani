@@ -1,6 +1,7 @@
 # Moje poznámky
 
 ## Krok 2 – Co v datech chybí?
+Age není vyplněn u 177 pasažérů
 
 Čeho jsem si všimla:
 

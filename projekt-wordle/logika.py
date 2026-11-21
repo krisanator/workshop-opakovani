@@ -8,3 +8,5 @@
 
 DELKA_SLOVA = 5
 POCET_POKUSU = 6
+
+def vyhodnot(hadane, tajne)
