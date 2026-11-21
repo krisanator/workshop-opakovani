@@ -9,3 +9,10 @@ import analyza
 
 print("Titanic")
 print(f"Data jsou v souboru {analyza.SOUBOR.name}.")
+
+pasazeri = analyza.nacti_pasazery(analyza.SOUBOR)
+
+print("Pasažéru celkem:", len(pasazeri))
+print("Sloupce:",list(pasazeri[0].keys()))
+print(pasazeri[0]["Name"])
+
