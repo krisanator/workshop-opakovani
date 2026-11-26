@@ -22,10 +22,14 @@ for pasazer in pasazeri:
     analyza.cislo_nebo_nic(vek_pasazera)
 
 pasazeri_none = 0
+novi_pasazeri = []
 
 for pasazer in pasazeri:
     upr_pasazer = analyza.uprav_pasazera(pasazer)
+    novi_pasazeri.append(upr_pasazer)
     if upr_pasazer["Age"] is None:
         pasazeri_none = pasazeri_none + 1
 
 print(f"{pasazeri_none} pasažérů nemá vyplněný věk.")
+
+print(analyza.prumerny_vek(novi_pasazeri))

@@ -39,3 +39,10 @@ def uprav_pasazera(radek):
     novy_radek["Age"] = cislo_nebo_nic(novy_radek["Age"])
     return novy_radek
 
+
+def prumerny_vek(pasazeri):
+    prumer_vek_pasazeru = 0
+    for pasazer in pasazeri:
+        prumer_vek_pasazeru = prumer_vek_pasazeru + pasazer["Age"]
+        return prumer_vek_pasazeru
+

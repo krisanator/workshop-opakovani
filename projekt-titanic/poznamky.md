@@ -7,7 +7,7 @@ Age není vyplněn u 177 pasažérů
 
 ## Krok 3 – Kdo byl na palubě?
 
-Můj odhad:
+Můj odhad: 45, 74
 Výsledek:
 Co mě překvapilo:
 
